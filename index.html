@@ -13,6 +13,12 @@ li div{display:flex;justify-content:space-between;gap:12px;padding:10px 12px}
 li em{font-size:.8rem;margin-left:8px} li i{display:block;height:4px;background:var(--ice)}
 .scroll{overflow-x:auto} table{width:100%;border-collapse:collapse;background:var(--card);font-size:.9rem}
 th,td{border:1px solid var(--line);padding:6px;text-align:center} tbody th{text-align:left}
+dl{padding:0;margin:0}
+dl>div{background:var(--card);border:1px solid var(--line);border-radius:6px;margin-top:8px;padding:10px 12px}
+dt{font-weight:600;margin-bottom:4px}
+dd{margin:0;color:var(--mute);font-size:.875rem}
+dd.scale{margin-top:4px}
+dd.scale b{color:var(--ink)}
 </style></head><body><main>
 <h1>State Transfer Decision Matrix</h1>
 <p>Snapshot from December 31, 2026. Scores are out of 5, and higher is better.</p>
@@ -43,4 +49,20 @@ th,td{border:1px solid var(--line);padding:6px;text-align:center} tbody th{text-
 <tr><th>Our Players in Top 20 <small>3.2%</small></th><td>3</td><td>3</td><td>3</td><td>3</td><td>5</td><td>3</td></tr>
 <tr><th>Fairness to Regulars <small>1.1%</small></th><td>5</td><td>2</td><td>5</td><td>–</td><td>5</td><td>1</td></tr>
 </tbody></table></div>
+<h2>Criteria Guide</h2>
+<p>What each criterion measures and how scores are assigned.</p>
+<dl>
+<div><dt>SvS Engagement <small>18.9%</small></dt><dd>Are members expected to show up? Are name cards used rather than hoarded?</dd><dd class="scale"><b>5</b> = organized rallies, prep required &nbsp;·&nbsp; <b>3</b> = uneven participation &nbsp;·&nbsp; <b>1</b> = little or none</dd></div>
+<div><dt>SvS Prep Record <small>18.9%</small></dt><dd>Check recent results on WOS Oracle.</dd><dd class="scale"><b>5</b> = usually wins &nbsp;·&nbsp; <b>3</b> = mixed &nbsp;·&nbsp; <b>1</b> = usually loses</dd></div>
+<div><dt>NAP Size <small>13.7%</small></dt><dd>Smaller NAPs are preferred.</dd><dd class="scale"><b>5</b> = NAP 3–4 &nbsp;·&nbsp; <b>3</b> = NAP 5–6 &nbsp;·&nbsp; <b>1</b> = one-alliance rule or no clear rules</dd></div>
+<div><dt>Invites Available <small>9.5%</small></dt><dd>We need about 20: 1 Special Invite (me) + 19 regular.</dd><dd class="scale"><b>5</b> = 35+ &nbsp;·&nbsp; <b>3</b> = 20–34 &nbsp;·&nbsp; <b>1</b> = under 20</dd></div>
+<div><dt>Burning &amp; Drama <small>12.6%</small></dt><dd>Frequent burning is a major concern.</dd><dd class="scale"><b>5</b> = no burning, little or no drama &nbsp;·&nbsp; <b>3</b> = occasional &nbsp;·&nbsp; <b>1</b> = frequent</dd></div>
+<div><dt>State Age Fit <small>7.4%</small></dt><dd>Must be within 1313–1680. Higher numbers are newer.</dd><dd class="scale"><b>5</b> = newer than 1472 &nbsp;·&nbsp; <b>3</b> = close to 1472 &nbsp;·&nbsp; <b>1</b> = older</dd></div>
+<div><dt>Alliance Cooperation <small>5.3%</small></dt><dd>Do alliances work together?</dd><dd class="scale"><b>5</b> = strong &nbsp;·&nbsp; <b>3</b> = some &nbsp;·&nbsp; <b>1</b> = none</dd></div>
+<div><dt>Number of Whales <small>3.2%</small></dt><dd>Too few puts the burden on me; too many makes a whale state.</dd><dd class="scale"><b>5</b> = 2–3 &nbsp;·&nbsp; <b>3</b> = 1, 4 or 5 &nbsp;·&nbsp; <b>1</b> = none or 6+</dd></div>
+<div><dt>My Power Rank vs. Whales <small>3.2%</small></dt><dd>Where I'd rank after moving.</dd><dd class="scale"><b>5</b> = #1–2 &nbsp;·&nbsp; <b>3</b> = #3–4 &nbsp;·&nbsp; <b>1</b> = #5 or lower</dd></div>
+<div><dt>R4 Spots for Us <small>3.2%</small></dt><dd>Officer spots promised to our group.</dd><dd class="scale"><b>5</b> = 2 or more &nbsp;·&nbsp; <b>3</b> = 1 &nbsp;·&nbsp; <b>1</b> = none</dd></div>
+<div><dt>Our Players in Top 20 <small>3.2%</small></dt><dd>How competitive our group would be.</dd><dd class="scale"><b>5</b> = 10+ &nbsp;·&nbsp; <b>3</b> = 4–9 &nbsp;·&nbsp; <b>1</b> = 0–3</dd></div>
+<div><dt>Fairness to Regulars <small>1.1%</small></dt><dd>Do the transfer rules welcome our whole group?</dd><dd class="scale"><b>5</b> = whales and active regulars both valued &nbsp;·&nbsp; <b>1</b> = only whales valued</dd></div>
+</dl>
 </main></body></html>
